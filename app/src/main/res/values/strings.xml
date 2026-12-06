@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Voidkin</string>
+
+    <!-- Home -->
+    <string name="total_balance">Total Balance</string>
+    <string name="action_scan_buy">Scan &amp; Buy</string>
+    <string name="action_pay">Pay</string>
+    <string name="action_request">Request</string>
+    <string name="action_history">History</string>
+    <string name="section_recent_scans">Recent Risk Scans</string>
+    <string name="section_watchlist">Watchlist</string>
+    <string name="empty_scans_title">No risk scans yet</string>
+    <string name="empty_scans_subtitle">Scan a token QR code or paste a Solana mint address to check liquidity, authorities, and holder risk.</string>
+    <string name="empty_watchlist_title">Your watchlist is empty</string>
+    <string name="empty_watchlist_subtitle">Save verified Solana tokens from Scan &amp; Buy to monitor price and liquidity changes here.</string>
+
+    <!-- Scan & Buy -->
+    <string name="scan_title">Scan &amp; Buy</string>
+    <string name="scan_subtitle">Verify risk before you swap on Solana</string>
+    <string name="scan_paste_hint">Paste Solana mint address or URL</string>
+    <string name="scan_analyze">Analyze Token</string>
+    <string name="scan_camera_permission_title">Camera access needed</string>
+    <string name="scan_camera_permission_body">Enable the camera to scan token QR codes and Solana Pay requests instantly.</string>
+    <string name="scan_enable_camera">Enable Camera</string>
+    <string name="scan_quick_select">Quick Select</string>
+
+    <!-- Pay -->
+    <string name="pay_generate_qr_nfc">Generate QR &amp; Arm NFC</string>
+    <string name="pay_send_payment">Send Payment</string>
+    <string name="pay_empty_history_title">No payments yet</string>
+    <string name="pay_empty_history_subtitle">Requested QR invoices and sent Solana Pay transfers will appear here.</string>
+
+    <!-- Profile -->
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_settings">Preferences</string>
+    <string name="setting_prefer_usdc">Prefer USDC settlement</string>
+    <string name="setting_prefer_usdc_desc">Automatically settle incoming requests in USDC</string>
+    <string name="setting_price_alerts">Price &amp; liquidity alerts</string>
+    <string name="setting_price_alerts_desc">Warn when watchlisted tokens drop sharply</string>
+    <string name="setting_haptics">Haptic feedback</string>
+    <string name="setting_haptics_desc">Subtle tactile feedback for scans and payments</string>
+    <string name="setting_default_currency">Default request currency</string>
+    <string name="setting_clear_scans">Clear recent scans</string>
+</resources>
